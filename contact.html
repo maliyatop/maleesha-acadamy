@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community | Maleesha Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Outfit', 'sans-serif'] },
+                    colors: {
+                        primary: '#00f0ff',
+                        secondary: '#7000ff',
+                        dark: { DEFAULT: '#0a0a0a', 100: '#1a1a1a', 200: '#2a2a2a' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+
+<body class="bg-dark text-white font-sans antialiased">
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass top-0 left-0 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <a href="index.html" class="flex items-center gap-3">
+                        <div
+                            class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center font-bold text-xl text-white">
+                            M</div>
+                        <span class="font-bold text-xl tracking-wider">MALEESHA <span
+                                class="text-primary">ACADEMY</span></span>
+                    </a>
+                </div>
+                <!-- Links -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html"
+                            class="text-gray-300 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Home</a>
+                        <a href="videos.html"
+                            class="text-gray-300 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Videos</a>
+                        <a href="about.html"
+                            class="text-gray-300 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">About</a>
+                        <a href="contact.html"
+                            class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300 border-b-2 border-primary">Subscribe</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="pt-32 pb-20 min-h-screen">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h1 class="text-3xl font-bold mb-8 text-center">Community Board</h1>
+
+            <!-- Comment Form -->
+            <div class="bg-dark-100 p-6 rounded-xl border border-white/10 mb-10 shadow-lg">
+                <h2 class="text-xl font-bold mb-4 flex items-center gap-2">
+                    <svg class="w-5 h-5 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd"
+                            d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z"
+                            clip-rule="evenodd" />
+                    </svg>
+                    Leave a Comment
+                </h2>
+                <form id="comment-form" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-400 mb-1">Name</label>
+                        <input type="text" id="comment-name" required
+                            class="w-full bg-dark-200 border border-white/10 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors placeholder-gray-600"
+                            placeholder="Your Name">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-400 mb-1">Message</label>
+                        <textarea id="comment-text" required rows="3"
+                            class="w-full bg-dark-200 border border-white/10 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors placeholder-gray-600"
+                            placeholder="Type your message here..."></textarea>
+                    </div>
+                    <button type="submit"
+                        class="w-full bg-primary text-black font-bold py-2 rounded-lg hover:bg-white transition-colors">Post
+                        Comment</button>
+                </form>
+            </div>
+
+            <!-- Comments List -->
+            <div id="comments-list" class="space-y-4">
+                <!-- Injected via JS -->
+                <p class="text-center text-gray-500 animate-pulse">Loading community thoughts...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Need main.js for local storage logic -->
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Maleesha Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Outfit', 'sans-serif'] },
+                    colors: {
+                        primary: '#00f0ff',
+                        secondary: '#7000ff',
+                        dark: { DEFAULT: '#0a0a0a', 100: '#1a1a1a', 200: '#2a2a2a' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+
+<body class="bg-dark text-white font-sans antialiased">
+    <!-- Navbar (Same as others) -->
+    <nav class="fixed w-full z-50 glass top-0 left-0 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <a href="index.html" class="flex items-center gap-3">
+                        <div
+                            class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center font-bold text-xl text-white">
+                            M</div>
+                        <span class="font-bold text-xl tracking-wider">MALEESHA <span
+                                class="text-primary">ACADEMY</span></span>
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html"
+                            class="text-gray-300 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Home</a>
+                        <a href="videos.html"
+                            class="text-gray-300 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Videos</a>
+                        <a href="about.html"
+                            class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300 border-b-2 border-primary">About</a>
+                        <a href="contact.html"
+                            class="bg-white/10 hover:bg-primary hover:text-dark px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 border border-white/20">Subscribe</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="pt-32 pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Image Section -->
+                <div class="relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-r from-primary to-secondary opacity-30 blur-3xl transform rotate-6">
+                    </div>
+                    <div
+                        class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10 rotate-3 hover:rotate-0 transition-transform duration-500">
+                        <!-- Placeholder for User with Mic -->
+                        <img src="assets/images/user-mic.jpg" alt="Maleesha Academy Host"
+                            class="w-full h-full object-cover"
+                            onerror="this.src='https://via.placeholder.com/600x800/1a1a1a/00f0ff?text=Maleesha+with+Mic'">
+                    </div>
+                </div>
+
+                <!-- Text Section -->
+                <div>
+                    <h2 class="text-primary font-bold tracking-widest uppercase mb-2">About The Channel</h2>
+                    <h1 class="text-4xl md:text-5xl font-extrabold mb-6 leading-tight">Empowering Sri Lanka with <span
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Tech
+                            Knowledge</span></h1>
+                    <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+                        Welcome to Maleesha Academy, the premier destination for technology enthusiasts in Sri Lanka.
+                        My mission is to simplify complex tech concepts and provide honest, in-depth reviews of the
+                        latest gadgets.
+                    </p>
+                    <p class="text-gray-300 text-lg mb-8 leading-relaxed">
+                        From detailed smartphone reviews to PC building tutorials, I cover it all in Sinhala to ensure
+                        everyone has access to the digital world.
+                    </p>
+
+                    <div class="flex gap-4">
+                        <div class="text-center p-4 glass rounded-xl w-32">
+                            <span class="block text-3xl font-bold text-white">50K+</span>
+                            <span class="text-xs text-gray-400 uppercase">Subscribers</span>
+                        </div>
+                        <div class="text-center p-4 glass rounded-xl w-32">
+                            <span class="block text-3xl font-bold text-white">2M+</span>
+                            <span class="text-xs text-gray-400 uppercase">Views</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
